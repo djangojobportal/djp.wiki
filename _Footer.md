@@ -1,0 +1,1 @@
+**Built and maintained by the:** *django job portal and community contributers.*
